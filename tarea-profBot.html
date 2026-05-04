@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfeBot - Automatización Educativa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ProfeBot: El Asistente Académico Virtual</h1>
+        <nav>
+            <ul>
+                <li><a href="#proceso">¿Cómo funciona?</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="proceso">
+            <h2>Descripción del Proceso</h2>
+            <p>ProfeBot es un flujo de trabajo (workflow) diseñado para transformar la manera en que los docentes
+                evalúan y brindan retroalimentación. Funciona 24/7 analizando respuestas de evaluaciones y
+                contrastándolas con material oficial para enviar tutorías personalizadas.</p>
+
+            <h3>Etapas de la Automatización</h3>
+            <ul>
+                <li><strong>Recepción de Datos:</strong> El flujo detecta nuevos exámenes enviados vía Google
+                    Forms.</li>
+                <li><strong>Análisis Cognitivo:</strong> Utiliza Google Gemini para comparar respuestas y generar
+                    explicaciones pedagógicas.</li>
+                <li><strong>Entrega y Comunicación:</strong> Envía un correo automático al estudiante con su
+                    calificación y retroalimentación en formato profesional.</li>
+            </ul>
+        </section>
+
+        <section id="beneficios">
+            <h2>Beneficios Clave del Sistema</h2>
+            <ul>
+                <li><strong>Ahorro Masivo de Tiempo:</strong> Elimina horas de trabajo manual en redacción de
+                    comentarios individuales.</li>
+                <li><strong>Aprendizaje Significativo:</strong> El estudiante recibe una explicación del porqué de sus
+                    errores basada en sus apuntes.</li>
+                <li><strong>Escalabilidad:</strong> Puede manejar desde 1 hasta 1,000 estudiantes simultáneamente.
+                </li>
+                <li><strong>Mantenibilidad:</strong> El profesor solo necesita actualizar su documento de Google Docs
+                    para cambiar el temario.</li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+            <h2>Consulta sobre el Proyecto</h2>
+            <p>Si tienes dudas sobre la arquitectura de este flujo, envíanos un mensaje:</p>
+            <form action="#" method="POST">
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+
+                <label for="email">Correo Institucional:</label><br>
+                <input type="email" id="email" name="email" placeholder="Escribe tu correo" required><br><br>
+
+                <label for="mensaje">Consulta:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+
+                <button type="submit">Enviar Consulta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Transformación Digital es un proyecto academico. Creado por: Henry Alvarenga, Olga Pereira
+            y Roberto Vásquez.</p>
+    </footer>
+
+</body>
+
+</html>
